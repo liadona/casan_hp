@@ -85,6 +85,7 @@ function EditDocument() {
               <option>Sertifikat</option>
               <option>Surat Masuk</option>
               <option>Surat Keluar</option>
+              <option>Peraturan</option>
             </select>
           </div>
 
